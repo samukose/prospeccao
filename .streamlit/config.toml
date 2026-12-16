@@ -1,0 +1,28 @@
+# Tema da interface. A tabela é desenhada em canvas: as cores dela só mudam por aqui.
+[theme]
+base = "dark"
+primaryColor = "#71717A"
+backgroundColor = "#09090B"
+secondaryBackgroundColor = "#18181B"
+textColor = "#F4F4F5"
+borderColor = "#27272A"
+dataframeBorderColor = "#27272A"
+dataframeHeaderBackgroundColor = "#18181B"
+linkColor = "#F4F4F5"
+showWidgetBorder = true
+baseRadius = "6px"
+buttonRadius = "6px"
+baseFontSize = 14
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#09090B"
+secondaryBackgroundColor = "#18181B"
+borderColor = "#27272A"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
